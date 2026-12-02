@@ -1,4 +1,4 @@
-/* Cadastro: olhinho, requisitos da senha e aviso de senhas diferentes.
+/* Olhinho de senha (Login e Cadastro); requisitos e aviso de senhas diferentes (só Cadastro).
    Nunca apaga os campos: só avisa. */
 (function () {
     'use strict';
@@ -8,17 +8,7 @@
     var conf = document.getElementById('Input_ConfirmPassword');
     var lista = document.getElementById('senhaReq');
     var aviso = document.getElementById('senhaAviso');
-    if (!form || !senha || !conf) return;
-
-    var regras = {
-        len: function (v) { return v.length >= 6; },
-        upper: function (v) { return /[A-Z]/.test(v); },
-        lower: function (v) { return /[a-z]/.test(v); },
-        num: function (v) { return /[0-9]/.test(v); },
-        sym: function (v) { return /[^A-Za-z0-9]/.test(v); }
-    };
-
-    // Olhinho
+    // Olhinho (vale para Login, Cadastro e qualquer campo com data-senha-toggle)
     document.querySelectorAll('[data-senha-toggle]').forEach(function (btn) {
         btn.addEventListener('click', function () {
             var campo = btn.parentElement.querySelector('input');
@@ -29,6 +19,17 @@
             campo.focus();
         });
     });
+
+    // O restante é só do Cadastro
+    if (!form || !senha || !conf) return;
+
+    var regras = {
+        len: function (v) { return v.length >= 6; },
+        upper: function (v) { return /[A-Z]/.test(v); },
+        lower: function (v) { return /[a-z]/.test(v); },
+        num: function (v) { return /[0-9]/.test(v); },
+        sym: function (v) { return /[^A-Za-z0-9]/.test(v); }
+    };
 
     function requisitosOk() {
         var ok = true;
