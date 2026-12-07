@@ -305,7 +305,7 @@ erDiagram
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,bootstrap,postgres,py,fastapi,docker,git,github,visualstudio,vscode,arduino,gemini&perline=8" alt="Tecnologias usadas: C#, .NET, HTML, CSS, JavaScript, Bootstrap, PostgreSQL, Python, FastAPI, Docker, Git, GitHub, Visual Studio, VS Code, Arduino e Gemini">
+<img src="https://skillicons.dev/icons?i=cs,dotnet,html,css,js,bootstrap,postgres,py,fastapi,docker,git,github,visualstudio,vscode,arduino,windows&perline=8" alt="Tecnologias usadas: C#, .NET, HTML, CSS, JavaScript, Bootstrap, PostgreSQL, Python, FastAPI, Docker, Git, GitHub, Visual Studio, VS Code, Arduino e Windows">
 
 <br><br>
 
