@@ -194,18 +194,22 @@ $$
 $$
 
 $$
-\text{Custo}\ (\text{R\$}) = E_{\text{mês}} \times \text{tarifa}\ (\text{R\$/kWh})
+\text{Custo}\ (\text{reais}) = E_{\text{mês}} \times \text{tarifa}\ (\text{reais por kWh})
 $$
 
-| Símbolo | Significado |
-|---|---|
-| **P** | Potência da máquina, em kW (se a placa traz cv, hp ou W, o sistema converte) |
-| **h<sub>dia</sub>** | Horas de uso por dia |
-| **d<sub>mês</sub>** | Dias de uso por mês |
-| **0,0461** | Fator de emissão em kg de CO₂ por kWh: média anual consolidada do Sistema Interligado Nacional (SIN) em **2025**, divulgada pelo MCTI (0,0461 tCO₂/MWh, ou 46,1 kg CO₂/MWh) |
+| Símbolo | O que é | Unidade | De onde vem |
+|:---:|---|:---:|---|
+| **P** | Potência da máquina | kW | Placa da máquina (se vier em cv, hp ou W, o sistema converte) |
+| **h<sub>dia</sub>** | Horas de uso por dia | h | Informado no cadastro do consumo |
+| **d<sub>mês</sub>** | Dias de uso por mês | dias | Informado no cadastro do consumo |
+| **E<sub>mês</sub>** | Energia consumida no mês | kWh | Calculada pelo sistema |
+| **0,0461** | Fator de emissão | kg CO₂ por kWh | Média anual do SIN em 2025, divulgada pelo MCTI |
+
+> [!NOTE]
+> **0,0461 tCO₂/MWh é o mesmo que 0,0461 kg CO₂/kWh** (ou 46,1 kg CO₂/MWh). É o fator médio anual consolidado do Sistema Interligado Nacional (SIN) para 2025.
 
 > [!IMPORTANT]
-> O resultado é uma **estimativa**: depende das horas e dos dias informados e da potência da placa, que a máquina nem sempre usa por inteiro. O fator de emissão também varia ao longo do tempo. Por isso cada registro guarda o fator utilizado. A medição com sensores está prevista no [roteiro](#roteiro).
+> O resultado é uma **estimativa**: depende das horas e dos dias informados e da potência da placa, que a máquina nem sempre usa por inteiro. O fator de emissão também varia ao longo do tempo. Por isso cada registro guarda o fator utilizado. A medição real com sensores (Arduino) é o próximo passo do projeto.
 
 ### Inteligência artificial
 
@@ -305,10 +309,10 @@ erDiagram
 
 <br><br>
 
-[![Render](https://img.shields.io/badge/Render-hospedagem-46E3B7?style=flat-square&logo=render&logoColor=black)](https://render.com/)
-[![Neon](https://img.shields.io/badge/Neon-PostgreSQL_na_nuvem-00E599?style=flat-square&logo=neon&logoColor=black)](https://neon.tech/)
-[![Brevo](https://img.shields.io/badge/Brevo-e--mails-0B996E?style=flat-square&logo=brevo&logoColor=white)](https://www.brevo.com/)
-[![UptimeRobot](https://img.shields.io/badge/UptimeRobot-monitoramento-3BD671?style=flat-square&logo=uptimerobot&logoColor=white)](https://uptimerobot.com/)
+[![Render](https://img.shields.io/badge/Render-hospedagem-0F766E?style=for-the-badge&logo=render&logoColor=white&labelColor=1F2937)](https://render.com/)
+[![Neon](https://img.shields.io/badge/Neon-PostgreSQL_na_nuvem-047857?style=for-the-badge&logo=neon&logoColor=white&labelColor=1F2937)](https://neon.tech/)
+[![Brevo](https://img.shields.io/badge/Brevo-e--mails-0B6E4F?style=for-the-badge&logo=brevo&logoColor=white&labelColor=1F2937)](https://www.brevo.com/)
+[![UptimeRobot](https://img.shields.io/badge/UptimeRobot-monitoramento-15803D?style=for-the-badge&logo=uptimerobot&logoColor=white&labelColor=1F2937)](https://uptimerobot.com/)
 
 </div>
 
@@ -454,20 +458,6 @@ Descarboniza/
 
 <br>
 
-## Roteiro
-
-- [x] Cadastro de máquinas, consumo e emissões
-- [x] Leitura da placa por foto (IA)
-- [x] Painel, análises, relatórios e sugestões de retrofit
-- [x] Eco, o assistente do sistema
-- [x] PWA e tema escuro
-- [ ] **Medição real de consumo com Arduino/ESP32** (sensor de corrente), comparando o consumo medido com o estimado
-- [ ] Fator de emissão por período (mensal/anual), em vez de um valor único
-- [ ] Bloqueio de login, limite de requisições e cabeçalhos de segurança
-- [ ] Contas de empresa com vários usuários
-
-<br>
-
 ## Equipe
 
 <div align="center">
@@ -482,17 +472,19 @@ Descarboniza/
 
 <table>
 <tr>
-<td align="center"><a href="https://github.com/victodcff"><img src="https://github.com/victodcff.png?size=160" width="96" alt="victodcff"><br><sub><b>@victodcff</b></sub></a></td>
-<td align="center"><a href="https://github.com/JulliaGabriella"><img src="https://github.com/JulliaGabriella.png?size=160" width="96" alt="JulliaGabriella"><br><sub><b>@JulliaGabriella</b></sub></a></td>
-<td align="center"><a href="https://github.com/guilherme-ogreofcodes"><img src="https://github.com/guilherme-ogreofcodes.png?size=160" width="96" alt="guilherme-ogreofcodes"><br><sub><b>@guilherme-ogreofcodes</b></sub></a></td>
-<td align="center"><a href="https://github.com/S1LVZ"><img src="https://github.com/S1LVZ.png?size=160" width="96" alt="S1LVZ"><br><sub><b>@S1LVZ</b></sub></a></td>
-<td align="center"><a href="https://github.com/GingerProgrammer"><img src="https://github.com/GingerProgrammer.png?size=160" width="96" alt="GingerProgrammer"><br><sub><b>@GingerProgrammer</b></sub></a></td>
+<td align="center" width="20%"><a href="https://github.com/guilherme-ogreofcodes"><img src="https://github.com/guilherme-ogreofcodes.png?size=160" width="96" alt="Guilherme Pereira"><br><b>Guilherme Pereira</b><br><sub>@guilherme-ogreofcodes</sub></a></td>
+<td align="center" width="20%"><a href="https://github.com/S1LVZ"><img src="https://github.com/S1LVZ.png?size=160" width="96" alt="João Victor"><br><b>João Victor</b><br><sub>@S1LVZ</sub></a></td>
+<td align="center" width="20%"><a href="https://github.com/JulliaGabriella"><img src="https://github.com/JulliaGabriella.png?size=160" width="96" alt="Júlia Gabriela"><br><b>Júlia Gabriela</b><br><sub>@JulliaGabriella</sub></a></td>
+<td align="center" width="20%"><a href="https://github.com/GingerProgrammer"><img src="https://github.com/GingerProgrammer.png?size=160" width="96" alt="Mariana Fernandes"><br><b>Mariana Fernandes</b><br><sub>@GingerProgrammer</sub></a></td>
+<td align="center" width="20%"><a href="https://github.com/victodcff"><img src="https://github.com/victodcff.png?size=160" width="96" alt="Rodrigo Victor"><br><b>Rodrigo Victor</b><br><sub>@victodcff</sub></a></td>
 </tr>
 </table>
 
-Rodrigo · Guilherme · João · Júlia · Mariana
+<br>
 
-**Instrutor:** Wallace Oliveira
+<a href="https://github.com/wallaceolive"><img src="https://github.com/wallaceolive.png?size=160" width="96" alt="Wallace Oliveira"></a>
+
+**Instrutor:** [Wallace Oliveira](https://github.com/wallaceolive) · [@wallaceolive](https://github.com/wallaceolive)
 
 </div>
 
@@ -511,7 +503,5 @@ O nome e a marca **SENAI** pertencem aos seus titulares e são citados aqui apen
 <img src="docs/img/divider.svg" alt="" width="100%">
 
 **Menos carbono. Mais eficiência. Mais futuro.**
-
-<sub>Feito com 💚 por estudantes do SENAI</sub>
 
 </div>
