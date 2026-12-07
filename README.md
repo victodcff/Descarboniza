@@ -464,17 +464,15 @@ Descarboniza/
 
 <img src="docs/img/senai.png" alt="SENAI" height="52">
 
-<br><br>
-
 **Projeto de TCC · Técnico em Desenvolvimento de Sistemas · SENAI**
 
 <br>
 
-<a href="https://github.com/guilherme-ogreofcodes"><img src="docs/img/team/guilherme.svg" width="164" alt="Guilherme Pereira, @guilherme-ogreofcodes"></a> <a href="https://github.com/S1LVZ"><img src="docs/img/team/joao.svg" width="164" alt="João Victor, @S1LVZ"></a> <a href="https://github.com/JulliaGabriella"><img src="docs/img/team/julia.svg" width="164" alt="Júlia Gabriela, @JulliaGabriella"></a> <a href="https://github.com/GingerProgrammer"><img src="docs/img/team/mariana.svg" width="164" alt="Mariana Fernandes, @GingerProgrammer"></a> <a href="https://github.com/victodcff"><img src="docs/img/team/rodrigo.svg" width="164" alt="Rodrigo Victor, @victodcff"></a>
+<a href="https://github.com/guilherme-ogreofcodes"><img src="docs/img/team/guilherme.svg" width="172" alt="Guilherme Pereira, @guilherme-ogreofcodes"></a> <a href="https://github.com/S1LVZ"><img src="docs/img/team/joao.svg" width="172" alt="João Victor, @S1LVZ"></a> <a href="https://github.com/JulliaGabriella"><img src="docs/img/team/julia.svg" width="172" alt="Júlia Gabriela, @JulliaGabriella"></a> <a href="https://github.com/GingerProgrammer"><img src="docs/img/team/mariana.svg" width="172" alt="Mariana Fernandes, @GingerProgrammer"></a> <a href="https://github.com/victodcff"><img src="docs/img/team/rodrigo.svg" width="172" alt="Rodrigo Victor, @victodcff"></a>
 
 <br>
 
-<a href="https://github.com/wallaceolive"><img src="docs/img/team/wallace.svg" width="164" alt="Wallace Oliveira, instrutor, @wallaceolive"></a>
+<a href="https://github.com/wallaceolive"><img src="docs/img/team/wallace.svg" width="172" alt="Wallace Oliveira, instrutor, @wallaceolive"></a>
 
 </div>
 
