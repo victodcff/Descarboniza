@@ -462,9 +462,9 @@ Descarboniza/
 
 <div align="center">
 
-<img src="docs/img/senai.png" alt="SENAI" height="52">
-
 **Projeto de TCC · Técnico em Desenvolvimento de Sistemas · SENAI**
+
+<img src="docs/img/senai.png" alt="SENAI" height="52">
 
 <br>
 
