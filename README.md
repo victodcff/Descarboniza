@@ -470,21 +470,11 @@ Descarboniza/
 
 <br>
 
-<table>
-<tr>
-<td align="center" width="20%"><a href="https://github.com/guilherme-ogreofcodes"><img src="https://github.com/guilherme-ogreofcodes.png?size=160" width="96" alt="Guilherme Pereira"><br><b>Guilherme Pereira</b><br><sub>@guilherme-ogreofcodes</sub></a></td>
-<td align="center" width="20%"><a href="https://github.com/S1LVZ"><img src="https://github.com/S1LVZ.png?size=160" width="96" alt="João Victor"><br><b>João Victor</b><br><sub>@S1LVZ</sub></a></td>
-<td align="center" width="20%"><a href="https://github.com/JulliaGabriella"><img src="https://github.com/JulliaGabriella.png?size=160" width="96" alt="Júlia Gabriela"><br><b>Júlia Gabriela</b><br><sub>@JulliaGabriella</sub></a></td>
-<td align="center" width="20%"><a href="https://github.com/GingerProgrammer"><img src="https://github.com/GingerProgrammer.png?size=160" width="96" alt="Mariana Fernandes"><br><b>Mariana Fernandes</b><br><sub>@GingerProgrammer</sub></a></td>
-<td align="center" width="20%"><a href="https://github.com/victodcff"><img src="https://github.com/victodcff.png?size=160" width="96" alt="Rodrigo Victor"><br><b>Rodrigo Victor</b><br><sub>@victodcff</sub></a></td>
-</tr>
-</table>
+<a href="https://github.com/guilherme-ogreofcodes"><img src="docs/img/team/guilherme.svg" width="164" alt="Guilherme Pereira, @guilherme-ogreofcodes"></a> <a href="https://github.com/S1LVZ"><img src="docs/img/team/joao.svg" width="164" alt="João Victor, @S1LVZ"></a> <a href="https://github.com/JulliaGabriella"><img src="docs/img/team/julia.svg" width="164" alt="Júlia Gabriela, @JulliaGabriella"></a> <a href="https://github.com/GingerProgrammer"><img src="docs/img/team/mariana.svg" width="164" alt="Mariana Fernandes, @GingerProgrammer"></a> <a href="https://github.com/victodcff"><img src="docs/img/team/rodrigo.svg" width="164" alt="Rodrigo Victor, @victodcff"></a>
 
 <br>
 
-<a href="https://github.com/wallaceolive"><img src="https://github.com/wallaceolive.png?size=160" width="96" alt="Wallace Oliveira"></a>
-
-**Instrutor:** [Wallace Oliveira](https://github.com/wallaceolive) · [@wallaceolive](https://github.com/wallaceolive)
+<a href="https://github.com/wallaceolive"><img src="docs/img/team/wallace.svg" width="164" alt="Wallace Oliveira, instrutor, @wallaceolive"></a>
 
 </div>
 
