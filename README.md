@@ -1,4 +1,4 @@
-<div align="center">
+.<div align="center">
 
 <img src="docs/img/banner.svg" alt="Descarboniza: menos carbono, mais eficiência, mais futuro" width="100%">
 
